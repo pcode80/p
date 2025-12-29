@@ -1,0 +1,9 @@
+# Generate input images
+python3 image_gen.py
+
+
+# Compile
+gcc -fopenmp Image_omp.c -o program4 -lgd
+
+# Execute
+./program4

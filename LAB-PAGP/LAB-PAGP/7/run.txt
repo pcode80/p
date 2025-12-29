@@ -1,0 +1,5 @@
+# Compile with GCC (runs on CPU)
+gcc -fopenmp mat_mul.c -o program7
+
+# Execute
+./program7

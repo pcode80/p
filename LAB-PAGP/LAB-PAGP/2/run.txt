@@ -1,0 +1,5 @@
+# Compile
+gcc -fopenmp matrix_multiply.c -o program2
+
+# Execute
+./program2

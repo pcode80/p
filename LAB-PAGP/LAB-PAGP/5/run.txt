@@ -1,0 +1,8 @@
+# Compile
+mpicc mpi_msg.c -o program5
+
+# Execute with 4 processes (recommended)
+mpirun -np 4 ./program5
+
+# Can also run with 2-6 processes
+mpirun -np 5 ./program5

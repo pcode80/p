@@ -1,0 +1,13 @@
+# Compile
+mpicc PI_MPI.c -o program1mpi
+
+# Execute with 4 processes
+mpirun -np 4 ./program1mpi
+
+
+
+# Compile
+gcc -fopenmp PI_OpenMP.c -o program1openmp
+
+# Execute
+./program1openmp
